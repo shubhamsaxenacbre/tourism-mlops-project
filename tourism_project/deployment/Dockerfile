@@ -21,7 +21,7 @@ WORKDIR $HOME/app
 # Copy all application files
 COPY --chown=user . $HOME/app
 
-# Run the Streamlit application on port 7860 (Hugging Face Spaces default)
+# Run the Streamlit application on default port 7860
 CMD ["streamlit", "run", "app.py", \
      "--server.port=7860", \
      "--server.address=0.0.0.0", \
